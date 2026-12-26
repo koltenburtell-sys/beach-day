@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "beachday:crab_leg"
+  },
+  "result": {
+    "id": "beachday:cooked_crab_leg"
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

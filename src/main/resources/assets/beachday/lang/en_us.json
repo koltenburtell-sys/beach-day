@@ -1,0 +1,17 @@
+{
+  "itemGroup.beachday": "Beach Day",
+  "item.beachday.seashell": "Seashell",
+  "item.beachday.crab_leg": "Crab Leg",
+  "item.beachday.ice_pop": "Ice Pop",
+  "item.beachday.tropical_drink": "Tropical Drink",
+  "item.beachday.sunscreen": "Sunscreen",
+  "item.beachday.cooked_crab_leg": "Cooked Crab Leg",
+  "item.beachday.crab_spawn_egg": "Crab Spawn Egg",
+  "entity.beachday.crab": "Crab",
+  "item.beachday.seagull_spawn_egg": "Seagull Spawn Egg",
+  "entity.beachday.seagull": "Seagull",
+  "item.beachday.seal_spawn_egg": "Seal Spawn Egg",
+  "entity.beachday.seal": "Seal",
+  "block.beachday.sandcastle": "Sandcastle",
+  "block.beachday.beach_ball": "Beach Ball"
+}

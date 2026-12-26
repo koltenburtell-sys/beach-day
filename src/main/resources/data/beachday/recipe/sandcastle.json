@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " S ",
+    "###"
+  ],
+  "key": {
+    "S": {
+      "item": "beachday:seashell"
+    },
+    "#": {
+      "item": "minecraft:sand"
+    }
+  },
+  "result": {
+    "id": "beachday:sandcastle",
+    "count": 1
+  }
+}
