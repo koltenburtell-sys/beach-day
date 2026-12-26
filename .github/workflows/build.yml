@@ -9,7 +9,19 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-      - run: chmod +x gradlew && ./gradlew build
+      # To update the mod, upload a new beach-day-mod.zip. Its files replace the ones in the repository for the build.
+      - name: Use the files in beach-day-mod.zip
+        run: |
+          if [ -f beach-day-mod.zip ]; then
+            unzip -q beach-day-mod.zip -d "$RUNNER_TEMP/mod"
+            rm -rf src
+            cp -r "$RUNNER_TEMP/mod/beach-day-mod/." .
+          fi
+          chmod +x gradlew
+      - name: Build
+        run: ./gradlew build
+      - name: Test in a real Minecraft server
+        run: ./gradlew runGametest
       - uses: actions/upload-artifact@v4
         with:
           name: beach-day-mod
