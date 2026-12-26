@@ -4,6 +4,7 @@ import com.example.beachday.entity.BeachAnimal;
 import com.example.beachday.entity.Crab;
 import com.example.beachday.entity.Seagull;
 import com.example.beachday.entity.Seal;
+import com.example.beachday.spawning.MobLimits;
 import net.fabricmc.fabric.api.biome.v1.BiomeModifications;
 import net.fabricmc.fabric.api.biome.v1.BiomeSelectors;
 import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
@@ -40,10 +41,14 @@ public class ModEntities {
 		addBeachSpawn(SEAL, 6, 1, 3);
 	}
 
+	private static int bigger(int groupSize) {
+		return (int) Math.round(groupSize * MobLimits.settings().beachGroupSize);
+	}
+
 	private static <T extends BeachAnimal> void addBeachSpawn(EntityType<T> type, int weight, int min, int max) {
 		SpawnPlacements.register(type, SpawnPlacementTypes.ON_GROUND,
 				Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, BeachAnimal::checkBeachSpawnRules);
 		BiomeModifications.addSpawn(BiomeSelectors.tag(BiomeTags.IS_BEACH),
-				MobCategory.CREATURE, type, weight, min, max);
+				MobCategory.CREATURE, type, weight, bigger(min), bigger(max));
 	}
 }
