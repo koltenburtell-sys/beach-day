@@ -3,7 +3,7 @@
   "id": "beachday",
   "version": "${version}",
   "name": "Beach Day",
-  "description": "Adds crabs, seagulls, seals and beach items.",
+  "description": "Adds crabs, seagulls, seals and beach items, and fills the world with more mobs.",
   "authors": ["You"],
   "license": "MIT",
   "icon": "assets/beachday/icon.png",
@@ -12,6 +12,7 @@
     "main": ["com.example.beachday.BeachDay"],
     "client": ["com.example.beachday.client.BeachDayClient"]
   },
+  "mixins": ["beachday.mixins.json"],
   "depends": {
     "fabricloader": ">=0.16.0",
     "minecraft": "~1.21.1",
